@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-sans text-slate-900 dark:text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .bg-app {
+    @apply bg-black;
+  }
+  .bg-app-gradient {
+    @apply bg-black;
+    background-image:
+      radial-gradient(1200px 500px at 5% 0%, rgba(249, 115, 22, 0.15), transparent 60%),
+      radial-gradient(900px 500px at 80% 10%, rgba(249, 115, 22, 0.08), transparent 55%);
+  }
+  .card-glass {
+    @apply rounded-2xl border border-orange-500/20 bg-black/60 backdrop-blur-md shadow-[0_12px_40px_rgba(0,0,0,0.5)];
+  }
+  .card-glass-soft {
+    @apply rounded-2xl border border-orange-500/15 bg-black/40 backdrop-blur-md;
+  }
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/80;
+  }
+  .btn-brand {
+    @apply inline-flex items-center justify-center rounded-xl bg-orange-500 px-4 py-2.5 font-semibold text-white shadow-[0_10px_30px_rgba(249,115,22,0.35)] hover:bg-orange-400 transition-colors;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-xl border border-orange-500/20 bg-black/40 px-4 py-2.5 font-medium text-orange-100 hover:bg-orange-500/10 transition-colors;
+  }
+}
